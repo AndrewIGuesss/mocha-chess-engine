@@ -1,0 +1,5 @@
+out/
+*.jar
+sources.txt
+*.pgn
+*.epd
