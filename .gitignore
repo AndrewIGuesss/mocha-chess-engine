@@ -3,3 +3,4 @@ out/
 sources.txt
 *.pgn
 *.epd
+src/tests/_TempTests.java
